@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-color: black;
+}
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+span, .error {
+    color: red;
+    margin: 0;
+}
+
+th, td {
+    text-decoration: none;
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    background-color: rgba(141, 139, 139, 0.317);
+    border-color: rgb(62, 62, 62);
+}
+
